@@ -1,1 +1,0 @@
-import{Nt as e,et as t}from"./index-p5QyEl4_.js";var n=t(`list`,()=>({items:e([]),finishedItems:e([]),currentItem:e(``),id:e(1)}),{persist:{key:`limone-list`}});export{n as t};

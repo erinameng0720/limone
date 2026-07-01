@@ -23,21 +23,21 @@
         <v-btn
           :disabled="status === STATUS.COUNTING || (list.currentItem.length === 0 && list.items.length === 0)"
           icon="mdi-play"
-          style="color: #8A9A86; background: #F7F5F0; box-shadow: none;"
+          style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;"
           @click="startTimer"
         />
         <!-- 只有倒數中才能暫停 -->
         <v-btn
           :disabled="status !== STATUS.COUNTING"
           icon="mdi-pause"
-          style="color: #8A9A86; background: #F7F5F0; box-shadow: none;"
+          style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;"
           @click="pauseTimer"
         />
         <!-- 目前有事項才能跳過 -->
         <v-btn
           :disabled="list.currentItem.length === 0"
           icon="mdi-skip-next"
-          style="color: #8A9A86; background: #F7F5F0; box-shadow: none;"
+          style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;"
           @click="finish"
         />
       </v-col>

@@ -1,6 +1,6 @@
 <template>
   <v-app>
-    <v-app-bar color="#8C827A">
+    <v-app-bar color="#8592A2">
       <v-container class="d-flex align-center">
         <v-app-bar-title style="color:#FFF268;">檸檬鐘</v-app-bar-title>
         <v-btn color="#E6E1DA" prepend-icon="mdi-home" to="/">首頁</v-btn>
@@ -9,7 +9,7 @@
       </v-container>
     </v-app-bar>
 
-    <v-main style="background:url('/花.png')no-repeat; background-size:cover;">
+    <v-main style="background:#D2E9FF;">
       <!-- Component 代表目前應該顯示的頁面元件 -->
       <router-view v-slot="{ Component }">
         <!--

@@ -2,20 +2,20 @@
   <v-container>
     <v-row>
       <v-col cols="12">
-        <h1 class="text-center" style="color: #4A3E3D;">設定</h1>
+        <h1 class="text-center" style="color: #8592A2;">設定</h1>
       </v-col>
 
       <v-col cols="12">
         <v-table>
           <thead>
-            <tr style="color: #4A3E3D; background: #E6E1DA;">
+            <tr style="color: #F7F5F0; background: #8E9BAE;">
               <th>名稱</th>
               <th>試聽</th>
               <th>選擇</th>
             </tr>
           </thead>
 
-          <tbody style="color: #4A3E3D; background: #F7F5F0;">
+          <tbody style="color:#8592A2; background: #F7F5F0;">
             <tr v-for="alarm in settings.alarms" :key="alarm.id">
               <td>{{ alarm.name }}</td>
 

@@ -2,10 +2,10 @@
   <v-container>
     <v-row>
       <v-col cols="12">
-        <h1 class="text-center" style="color: #4A3E3D;">未完成</h1>
+        <h1 class="text-center" style="color: #8592A2;">未完成</h1>
       </v-col>
 
-      <v-col cols="12" style="color: #4A3E3D;">
+      <v-col cols="12" style="color: #75809C;">
         <v-text-field
           ref="newItemTextField"
           v-model="newItem"
@@ -22,7 +22,7 @@
 
         <v-table>
           <thead>
-            <tr style="color: #4A3E3D; background: #E6E1DA;">
+            <tr style="color: #F7F5F0; background: #8E9BAE;">
               <th>名稱</th>
               <th>操作</th>
             </tr>
@@ -30,7 +30,7 @@
 
           <tbody>
             <tr v-for="(item, idx) in list.items" :key="item.id">
-              <td style="color: #4A3E3D; background: #F7F5F0;">
+              <td style="color: #8E9BAE; background: #F7F5F0;">
                 <v-text-field
                   v-show="item.edit"
                   ref="editItemTextField"
@@ -47,15 +47,15 @@
                 </template>
               </td>
 
-              <td style="color: #4A3E3D; background: #F7F5F0;">
+              <td style="color: #F7F5F0; background: #F7F5F0;">
                 <template v-if="item.edit">
-                  <v-btn icon="mdi-undo" style="color: #8A9A86; background: #F7F5F0; box-shadow: none;" @click="cancelEditItem(item)" />
-                  <v-btn icon="mdi-check" style="color: #8A9A86; background: #F7F5F0; box-shadow: none;" @click="submitEditItem(item, idx)" />
+                  <v-btn icon="mdi-undo" style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;" @click="cancelEditItem(item)" />
+                  <v-btn icon="mdi-check" style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;" @click="submitEditItem(item, idx)" />
                 </template>
 
                 <template v-else>
-                  <v-btn icon="mdi-pencil" style="color: #8A9A86; background: #F7F5F0; box-shadow: none;" @click="editItem(item)" />
-                  <v-btn icon="mdi-delete" style="color: #8A9A86; background: #F7F5F0; box-shadow: none;" @click="delItem(item.id)" />
+                  <v-btn icon="mdi-pencil" style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;" @click="editItem(item)" />
+                  <v-btn icon="mdi-delete" style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;" @click="delItem(item.id)" />
                 </template>
               </td>
             </tr>
@@ -64,13 +64,13 @@
       </v-col>
 
       <v-col cols="12">
-        <h1 class="text-center" style="color: #4A3E3D;">已完成</h1>
+        <h1 class="text-center" style="color: #8592A2;">已完成</h1>
       </v-col>
 
       <v-col cols="12">
         <v-table>
           <thead>
-            <tr style="color: #4A3E3D; background: #E6E1DA;">
+            <tr style="color: #F7F5F0; background: #8E9BAE;">
               <th>名稱</th>
               <th>操作</th>
             </tr>
@@ -78,10 +78,10 @@
 
           <tbody>
             <tr v-for="item in list.finishedItems" :key="item.id">
-              <td style="color: #4A3E3D; background: #F7F5F0;">{{ item.text }}</td>
+              <td style="color: #8E9BAE; background: #F7F5F0;">{{ item.text }}</td>
 
-              <td style="color: #4A3E3D; background: #F7F5F0;">
-                <v-btn icon="mdi-delete" style="color: #8A9A86; background: #F7F5F0; box-shadow: none;" @click="delFinishedItem(item.id)" />
+              <td style="color: #F7F5F0; background: #F7F5F0;">
+                <v-btn icon="mdi-delete" style="color: #8E9BAE; background: #F7F5F0; box-shadow: none;" @click="delFinishedItem(item.id)" />
               </td>
             </tr>
           </tbody>
